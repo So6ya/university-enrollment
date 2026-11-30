@@ -13,7 +13,7 @@ import university.service.EnrollmentService;
 
 public final class Application {
 
-    private static final int METRICS_PORT = 8080;
+    private static final int METRICS_PORT = 8081;
 
     private Application() {
     }
